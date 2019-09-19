@@ -1,4 +1,4 @@
-I looked at the ways to enter into communication, for a non web-coding-technical person like me, and i could not see any fitting box, for this message, which i wrote after reading about netiquette on forking, cloning, contributing, in stack-exchange.  until i learn to go through the format, i let it sit here.  
+I looked at the ways to enter into communication, for a non web-coding-technical person like me, and i could not see any fitting box for this message. I wrote it after reading about netiquette on forking, cloning, contributing, in stack-exchange.  I forked chessground, then deleted the fork, and given the filter, re-forked with notice, renamed to no confusion.
 
 To ornicar, owner of lichess repository  
 
@@ -14,4 +14,4 @@ I intend to learn about javascript, css, github, and other dependencies of your 
 
 Thank you for your attention, and i can answer and discuss as much as needed.  
 
-** (journal-ed in lichess forum, painfully perhaps and another lichess user's correspondance)
+** (journal-ed in lichess forum, and another lichess user's correspondance)
